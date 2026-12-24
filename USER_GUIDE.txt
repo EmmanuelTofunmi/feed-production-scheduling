@@ -1,0 +1,27 @@
+FEED PRODUCTION SCHEDULING — USER GUIDE
+
+1. SET UP A RUN
+1. Products: Enter the weekly batches and grinding and mixing times.
+2. Plant and capacity: Enter workers, shift times and machine numbers; choose a capacity configuration.
+3. Routing: Set weekday plans or dedicated machines where needed.
+4. Scenarios: Select the disruptions to test, then run the schedule and simulation.
+
+The bundled values are fictional examples. Replace them with authorised data for your own plant.
+
+2. OVERTIME AND RESULTS
+Optional daily overtime is the maximum extra time allowed on each weekday, including Friday. Enter 60 for up to one hour per day. The schedule may use less.
+
+Baseline finish is the planned time. Typical finish is the middle result across simulation runs. The Friday normal closing time remains a separate measure, even when Friday overtime is allowed.
+
+3. CAPACITY AND WORKFORCE
+Capacity search tests workloads without overtime. It starts at the entered workload, moves in steps of five, then refines the first interval. Its feasible result is a local search result, not necessarily the largest possible workload.
+
+Workforce sensitivity tests workers available at the same time, not a staff roster. With overtime allowed, it searches for low overtime at each worker level and may reuse a valid matching main schedule. With early stopping selected, it stops at zero overtime or when two consecutive worker levels give the same overtime. Higher levels may use less overtime; clear the early-stopping option to test the full range. The result is not necessarily the minimum possible.
+
+4. WHEN A SEARCH IS UNRESOLVED
+UNKNOWN means the solver did not find or rule out a schedule within its time limit. It does not prove the workload is impossible. A full analysis can take longer than the per-search limit because it may perform many searches.
+
+5. SAVE AND REUSE
+Save a setup to reuse inputs; export a workbook to retain results. The app also keeps result caches locally and may reuse an identical run. Clear all outputs clears the screen, not the cache. Changing the solver limit or relevant inputs starts a new search.
+
+Review saved files before sharing: they may contain your production inputs and results.
